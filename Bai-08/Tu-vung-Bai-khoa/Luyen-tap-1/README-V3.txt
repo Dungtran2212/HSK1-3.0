@@ -1,0 +1,1 @@
+Mở index.html bằng Live Server. V3 giữ 4 tranh và 12 chặng V2, thêm hành trình 12 nhiệm vụ hỗn hợp. Từ sai hoặc dùng gợi ý được thêm lại sau tối đa hai nhiệm vụ khác, đổi dạng bài. Tiến độ ghi nhớ 0–3 lưu localStorage; không đồng bộ giữa thiết bị. Hành trình đang chơi không lưu khi đóng trang. Giọng đọc dùng Web Speech. Chế độ học không tăng mức ghi nhớ. Không cần thư viện ngoài.
